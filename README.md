@@ -61,4 +61,4 @@ This repository is maintained by [OfferGenie](https://offergenie.ai). Content is
 
 ---
 
-*Last updated: Dec 31, 2026
+*Last updated: Jan 01, 2027
